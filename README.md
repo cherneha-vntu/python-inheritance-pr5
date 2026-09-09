@@ -33,7 +33,7 @@ $ python3 task1.py
 Dog barks
 ```
 
-![Execution demonstration](screenshot1.png)
+![Task 1 execution demonstration](screenshot1.png)
 
 **Task 2 (`task2.py`)**
 ```text
@@ -41,7 +41,7 @@ $ python3 task2.py
 Площа прямокутника: 50
 ```
 
-![Execution demonstration](screenshot2.png)
+![Task 2 execution demonstration](screenshot2.png)
 
 **Task 3 (`task3.py`)**
 ```text
@@ -51,7 +51,7 @@ Flyable flies
 Eagle hunts
 ```
 
-![Execution demonstration](screenshot3.png)
+![Task 3 execution demonstration](screenshot3.png)
 
 ## Contributing
 

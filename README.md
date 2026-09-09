@@ -4,13 +4,18 @@ This project is a practical work for the "Object-Oriented Programming" course.
 
 ## Description
 
-This practice is dedicated to implementing class hierarchies and understanding inheritance principles in OOP, including extending functionality and overriding methods.
+The main objective of this practice is to learn how to use inheritance for creating classes in Python.
 
 ## Programs Included
 
-- **`task1.py`**: Implements base and derived classes to demonstrate single inheritance.
-- **`task2.py`**: Demonstrates method overriding within derived classes to modify inherited behavior.
-- **`task3.py`**: Shows how to properly use the `super()` function to ensure base class initialization during derived class construction.
+### 1. Basic Inheritance (`task1.py`)
+Creates a superclass `Animal` with a `speak()` method. A derived class `Dog` inherits from `Animal` and *overrides* the `speak()` method, replacing the standard text with a dog-specific behavior.
+
+### 2. Method Overriding and Initialization (`task2.py`)
+The `Shape` class provides a base template with an `area()` method returning `0`. The `Rectangle` class adds an `__init__` constructor that takes length and width. The `area()` method is completely overridden to calculate `length * width`.
+
+### 3. Multiple Inheritance (`task3.py`)
+Demonstrates Python's ability to inherit properties from multiple classes simultaneously. The `Eagle` class inherits from both `Bird` (inheriting the egg-laying method) and `Flyable` (flying ability). It also receives its own unique `hunt()` method, allowing the `Eagle` object to call all three methods.
 
 ## How to Compile and Run
 
@@ -22,10 +27,24 @@ python3 task1.py
 
 ## Example Usage
 
-Example run of **`task2.py`**:
+**Task 1 (`task1.py`)**
 ```text
-Base class method called.
-Derived class overridden method called.
+$ python3 task1.py
+Dog barks
+```
+
+**Task 2 (`task2.py`)**
+```text
+$ python3 task2.py
+Площа прямокутника: 50
+```
+
+**Task 3 (`task3.py`)**
+```text
+$ python3 task3.py
+Bird lays eggs
+Flyable flies
+Eagle hunts
 ```
 
 ## Contributing
